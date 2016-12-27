@@ -1,6 +1,6 @@
 - [x] Show code map tree
 - [x] Filter by members names
-- [ ] Display icons overrides for _override_, _static_, _virtual_ members, etc.
+- [ ] Display icons overlays for _override_, _static_, _virtual_ members, etc.
 - [ ] Settings (e.g. saveable width)
 - [ ] Full functions descriptions, not only name
 - [ ] Tooltips with xml documentation support
